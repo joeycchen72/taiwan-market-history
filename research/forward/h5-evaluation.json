@@ -1,6 +1,6 @@
 {
  "version": "forward-h5-v1",
- "updatedThrough": "2026-12-03",
+ "updatedThrough": "2026-12-04",
  "missedMonths": [],
  "months": {
   "2026-11-02": {
@@ -22,7 +22,7 @@
    "picks": 84,
    "sealedAt": "2026-12-01T11:13:46.001Z",
    "status": "pending",
-   "maturesAfterTradingDays": 19
+   "maturesAfterTradingDays": 18
   }
  }
 }
