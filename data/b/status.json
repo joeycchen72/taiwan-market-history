@@ -1,11 +1,15 @@
 {
- "at": "2026-12-10T10:49:48.099Z",
- "formations": 155,
- "saved": 0,
- "errors": [],
+ "at": "2026-12-11T11:48:55.354Z",
+ "formations": 156,
+ "saved": 5,
+ "errors": [
+  "qfii-twse|2026-12-11 too few rows (0)",
+  "margin-twse|2026-12-11 too few rows (0)",
+  "margin-tpex|2026-12-11 too few rows (0)"
+ ],
  "progress": {
-  "done": 1242,
-  "total": 1242,
-  "pct": 100
+  "done": 1247,
+  "total": 1250,
+  "pct": 99.8
  }
 }

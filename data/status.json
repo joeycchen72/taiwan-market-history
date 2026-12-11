@@ -1,16 +1,18 @@
 {
- "at": "2026-12-10T10:49:36.714Z",
+ "at": "2026-12-11T11:48:06.308Z",
  "range": [
   "2014-01-01",
-  "2026-12-10"
+  "2026-12-11"
  ],
- "requests": 6,
- "saved": 6,
+ "requests": 4,
+ "saved": 3,
  "closed": 0,
- "errors": [],
+ "errors": [
+  "tpex|2026-12-11 fetch failed"
+ ],
  "progress": {
-  "done": 6910,
-  "total": 6910,
+  "done": 6911,
+  "total": 6912,
   "pct": 100
  }
 }

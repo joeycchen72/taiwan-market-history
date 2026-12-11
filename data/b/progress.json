@@ -1241,7 +1241,16 @@
   "pe-tpex|2026-11-11": "ok:894",
   "qfii-tpex|2026-11-11": "ok:898",
   "revenue16-otc|2026-10": "ok:868",
-  "revenue16-sii|2026-10": "ok:997"
+  "revenue16-sii|2026-10": "ok:997",
+  "revenue-sii|2026-11": "ok:985",
+  "qfii-tpex|2026-12-11": "ok:899",
+  "revenue-otc|2026-11": "ok:870",
+  "pe-twse|2026-12-11": "ok:1085",
+  "pe-tpex|2026-12-11": "ok:897"
  },
- "failures": {}
+ "failures": {
+  "qfii-twse|2026-12-11": 1,
+  "margin-twse|2026-12-11": 1,
+  "margin-tpex|2026-12-11": 1
+ }
 }
