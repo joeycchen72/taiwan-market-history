@@ -1,8 +1,9 @@
 {
  "version": "forward-b-v1.1",
- "updatedThrough": "2026-12-11",
+ "updatedThrough": "2026-12-14",
  "missed": [
-  "B4 2026-11"
+  "B4 2026-11",
+  "B4 2026-12"
  ],
  "months": {
   "B2": {
@@ -10,7 +11,7 @@
     "picks": 190,
     "sealedAt": "2026-11-16T23:26:18.372Z",
     "status": "pending",
-    "maturesAfterTradingDays": 2
+    "maturesAfterTradingDays": 1
    }
   },
   "B4": {},
@@ -19,7 +20,7 @@
     "picks": 6,
     "sealedAt": "2026-11-16T23:26:18.372Z",
     "status": "pending",
-    "maturesAfterTradingDays": 2
+    "maturesAfterTradingDays": 1
    }
   }
  }

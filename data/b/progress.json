@@ -1246,11 +1246,10 @@
   "qfii-tpex|2026-12-11": "ok:899",
   "revenue-otc|2026-11": "ok:870",
   "pe-twse|2026-12-11": "ok:1085",
-  "pe-tpex|2026-12-11": "ok:897"
+  "pe-tpex|2026-12-11": "ok:897",
+  "qfii-twse|2026-12-11": "ok:1382",
+  "margin-twse|2026-12-11": "ok:1320",
+  "margin-tpex|2026-12-11": "ok:926"
  },
- "failures": {
-  "qfii-twse|2026-12-11": 1,
-  "margin-twse|2026-12-11": 1,
-  "margin-tpex|2026-12-11": 1
- }
+ "failures": {}
 }

@@ -1,18 +1,18 @@
 {
- "at": "2026-12-11T11:48:06.308Z",
+ "at": "2026-12-14T10:14:44.604Z",
  "range": [
   "2014-01-01",
-  "2026-12-11"
+  "2026-12-14"
  ],
- "requests": 4,
- "saved": 3,
+ "requests": 5,
+ "saved": 4,
  "closed": 0,
  "errors": [
-  "tpex|2026-12-11 fetch failed"
+  "tpex|2026-12-14 The operation was aborted due to timeout"
  ],
  "progress": {
-  "done": 6911,
-  "total": 6912,
+  "done": 6913,
+  "total": 6914,
   "pct": 100
  }
 }
