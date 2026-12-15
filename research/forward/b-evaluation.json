@@ -1,6 +1,6 @@
 {
  "version": "forward-b-v1.1",
- "updatedThrough": "2026-12-14",
+ "updatedThrough": "2026-12-15",
  "missed": [
   "B4 2026-11",
   "B4 2026-12"
@@ -10,8 +10,17 @@
    "2026-11-16": {
     "picks": 190,
     "sealedAt": "2026-11-16T23:26:18.372Z",
-    "status": "pending",
-    "maturesAfterTradingDays": 1
+    "status": "matured",
+    "exitDate": "2026-12-15",
+    "picksCounted": 190,
+    "restCounted": 626,
+    "excludedUnknown": 0,
+    "delistExits": 75,
+    "picksPct": -11.268,
+    "restPct": -9.357,
+    "excessPct": -1.911,
+    "benchmark0050Pct": -10.1,
+    "note": "含息、未扣成本；來回成本約 0.785%"
    }
   },
   "B4": {},
@@ -19,8 +28,17 @@
    "2026-11-16": {
     "picks": 6,
     "sealedAt": "2026-11-16T23:26:18.372Z",
-    "status": "pending",
-    "maturesAfterTradingDays": 1
+    "status": "matured",
+    "exitDate": "2026-12-15",
+    "picksCounted": 6,
+    "restCounted": 184,
+    "excludedUnknown": 0,
+    "delistExits": 4,
+    "picksPct": -19.163,
+    "restPct": -11.01,
+    "excessPct": -8.153,
+    "benchmark0050Pct": -10.1,
+    "note": "含息、未扣成本；來回成本約 0.785%"
    }
   }
  }
