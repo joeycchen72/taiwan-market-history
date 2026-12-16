@@ -1249,7 +1249,9 @@
   "pe-tpex|2026-12-11": "ok:897",
   "qfii-twse|2026-12-11": "ok:1382",
   "margin-twse|2026-12-11": "ok:1320",
-  "margin-tpex|2026-12-11": "ok:926"
+  "margin-tpex|2026-12-11": "ok:926",
+  "revenue16-otc|2026-11": "ok:870",
+  "revenue16-sii|2026-11": "ok:997"
  },
  "failures": {}
 }
