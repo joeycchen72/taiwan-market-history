@@ -8,10 +8,10 @@
   "buyPct": 0.2425,
   "sellPct": 0.5425
  },
- "updatedThrough": "2026-12-16",
+ "updatedThrough": "2026-12-17",
  "start": "2026-11-17",
- "nav": 81327,
- "bench": 91265,
+ "nav": 84550,
+ "bench": 94905,
  "periods": [
   {
    "month": "2026-11",
@@ -59,8 +59,44 @@
    "month": "2026-12",
    "formationDate": "2026-12-16",
    "delayed": false,
-   "picks": [],
-   "status": "waiting for entry"
+   "picks": [
+    {
+     "code": "5490",
+     "entryPrice": 44.55,
+     "returnPct": 8.64
+    },
+    {
+     "code": "6614",
+     "entryPrice": 79.3,
+     "returnPct": 2.9
+    },
+    {
+     "code": "1232",
+     "entryPrice": 175,
+     "returnPct": 2
+    },
+    {
+     "code": "3029",
+     "entryPrice": 150.5,
+     "returnPct": 5.98
+    },
+    {
+     "code": "6221",
+     "entryPrice": 48.55,
+     "returnPct": 4.43
+    },
+    {
+     "code": "6782",
+     "entryPrice": 335.5,
+     "returnPct": 1.34
+    }
+   ],
+   "entryDate": "2026-12-17",
+   "missing": [],
+   "status": "holding",
+   "exitDue": null,
+   "tradingDaysLeft": 20,
+   "navAfter": 84550
   }
  ],
  "marks": [
@@ -173,6 +209,11 @@
    "date": "2026-12-16",
    "nav": 81327,
    "bench": 91265
+  },
+  {
+   "date": "2026-12-17",
+   "nav": 84550,
+   "bench": 94905
   }
  ],
  "note": "持有中的期別以最新收盤估值，尚未扣賣出成本；0050 同日開盤買進持有、未扣賣出成本"
