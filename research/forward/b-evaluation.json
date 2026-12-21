@@ -1,6 +1,6 @@
 {
  "version": "forward-b-v1.1",
- "updatedThrough": "2026-12-17",
+ "updatedThrough": "2026-12-18",
  "missed": [
   "B4 2026-11",
   "B4 2026-12"
@@ -15,7 +15,7 @@
     "picksCounted": 190,
     "restCounted": 626,
     "excludedUnknown": 0,
-    "delistExits": 2,
+    "delistExits": 1,
     "picksPct": -12.132,
     "restPct": -9.642,
     "excessPct": -2.49,
@@ -26,7 +26,7 @@
     "picks": 175,
     "sealedAt": "2026-12-16T09:58:32.683Z",
     "status": "pending",
-    "maturesAfterTradingDays": 20
+    "maturesAfterTradingDays": 19
    }
   },
   "B4": {},
@@ -39,7 +39,7 @@
     "picksCounted": 6,
     "restCounted": 184,
     "excludedUnknown": 0,
-    "delistExits": 1,
+    "delistExits": 0,
     "picksPct": -18.031,
     "restPct": -11.939,
     "excessPct": -6.092,
@@ -50,7 +50,7 @@
     "picks": 6,
     "sealedAt": "2026-12-16T09:58:32.683Z",
     "status": "pending",
-    "maturesAfterTradingDays": 20
+    "maturesAfterTradingDays": 19
    }
   }
  }
