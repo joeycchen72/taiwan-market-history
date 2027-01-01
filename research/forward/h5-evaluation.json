@@ -1,6 +1,6 @@
 {
  "version": "forward-h5-v1",
- "updatedThrough": "2026-12-30",
+ "updatedThrough": "2026-12-31",
  "missedMonths": [],
  "months": {
   "2026-11-02": {
@@ -21,8 +21,17 @@
   "2026-12-01": {
    "picks": 84,
    "sealedAt": "2026-12-01T11:13:46.001Z",
-   "status": "pending",
-   "maturesAfterTradingDays": 1
+   "status": "matured",
+   "exitDate": "2026-12-31",
+   "picksCounted": 83,
+   "restCounted": 755,
+   "excludedUnknown": 3,
+   "delistExits": 0,
+   "picksPct": 9.098,
+   "restPct": -3.964,
+   "excessPct": 13.062,
+   "benchmark0050Pct": -9.1,
+   "note": "含息、未扣成本；來回成本約 0.785%"
   }
  }
 }
